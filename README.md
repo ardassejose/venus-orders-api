@@ -21,17 +21,20 @@ For further reference, please consider the following sections:
 
 ### Guides
 
-The following guides illustrate how to use some features concretely:
+## Como executar localmente
 
-* [Building a RESTful Web Service with Spring Boot Actuator](https://spring.io/guides/gs/actuator-service/)
-* [Accessing Data with JPA](https://spring.io/guides/gs/accessing-data-jpa/)
-* [Building a RESTful Web Service](https://spring.io/guides/gs/rest-service/)
-* [Serving Web Content with Spring MVC](https://spring.io/guides/gs/serving-web-content/)
-* [Building REST services with Spring](https://spring.io/guides/tutorials/rest/)
+1. Build
 
-### Additional Links
+Linux
+> ./gradlew build
 
-These additional references should also help you:
+Windows
+> gradlew.bat build
 
-* [Gradle Build Scans – insights for your project's build](https://scans.gradle.com#gradle)
+2. Inicializar
+Linux
+> ./gradlew bootRun
+
+Windows
+> gradlew.bat bootRun
 
